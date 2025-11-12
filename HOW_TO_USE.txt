@@ -1,0 +1,126 @@
+========================================
+ECE DEPARTMENT EVENT WEBSITE
+HOW TO USE GUIDE
+========================================
+
+QUICK START:
+-----------
+1. Open "index.html" in your web browser
+2. The website is ready to use immediately!
+
+TESTING THE WEBSITE:
+-------------------
+✓ Click on navigation links (HOME, EVENTS, ABOUT US, CONTACT)
+✓ Scroll down to see event cards
+✓ Click "REGISTER" button to test the registration form
+✓ Click "EXPLORE" button to see full event details
+✓ Try resizing the browser window to test responsive design
+✓ Test on mobile phone for mobile view
+
+MANAGING EVENTS:
+---------------
+To add/edit/remove events:
+1. Open "events.json" in a text editor
+2. Follow the existing format to add new events:
+   - Update the "id" (must be unique)
+   - Change "name", "description", "date", "time", "venue"
+   - Update "prizePool" and "teamSize"
+   - Add an image URL (can use Unsplash for free images)
+3. Save the file
+4. Refresh the webpage to see changes
+
+VIEWING REGISTRATIONS:
+---------------------
+Method 1 - Download all registrations:
+1. Open the website
+2. Press F12 (opens Developer Tools)
+3. Go to "Console" tab
+4. Type: downloadRegistrations()
+5. Press Enter
+6. A file "event-registrations.json" will download
+
+Method 2 - View in browser storage:
+1. Press F12 (Developer Tools)
+2. Go to "Application" tab (Chrome) or "Storage" tab (Firefox)
+3. Click "Local Storage" on the left
+4. Click on your website URL
+5. Find "registrations" key
+6. View all registration data
+
+CUSTOMIZING THE WEBSITE:
+-----------------------
+Colors: Edit CSS variables in styles.css (lines 10-20)
+Content: Edit text in index.html
+College Info: Update About Us and Contact sections in index.html
+Functionality: Modify script.js
+
+DEPLOYMENT OPTIONS:
+------------------
+1. GitHub Pages (Free):
+   - Create GitHub account
+   - Upload files to repository
+   - Enable Pages in Settings
+
+2. Netlify/Vercel (Free):
+   - Drag and drop the entire folder
+   - Get instant live URL
+
+3. Traditional Hosting:
+   - Upload via FTP to your hosting provider
+   - Keep file structure intact
+
+TROUBLESHOOTING:
+---------------
+Q: Events not showing?
+A: Check if events.json is in the same folder as index.html
+
+Q: Styles not working?
+A: Make sure styles.css is in the same folder as index.html
+
+Q: Registration not saving?
+A: Check browser console (F12) for errors
+   Make sure browser allows localStorage
+
+Q: Images not loading?
+A: Check internet connection (images load from Unsplash)
+   Or replace with local image files
+
+BROWSER REQUIREMENTS:
+--------------------
+✓ Chrome (Recommended)
+✓ Firefox
+✓ Safari
+✓ Edge
+✓ Opera
+
+FEATURES INCLUDED:
+-----------------
+✓ Fully responsive (mobile, tablet, desktop)
+✓ 6 sample events pre-loaded
+✓ Registration form with validation
+✓ Event details modal
+✓ About Us section for ECE department
+✓ Contact information section
+✓ Smooth scrolling navigation
+✓ Futuristic cyberpunk theme
+✓ Animated backgrounds and effects
+✓ Local storage for registrations
+✓ Downloadable registration data
+
+SAMPLE EVENT DATES:
+------------------
+All events are set for November 2025.
+To update:
+1. Open events.json
+2. Change "date" field (format: YYYY-MM-DD)
+3. Change "registrationDeadline" field
+4. Save and refresh
+
+NEED HELP?
+----------
+Check README.md for detailed documentation
+All code is commented for easy understanding
+
+========================================
+Enjoy your ECE Tech Fest Website!
+========================================

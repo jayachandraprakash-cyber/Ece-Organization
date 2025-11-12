@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECE Department - Tech Events</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">ECE</span>
+                <span class="logo-subtext">DEPARTMENT</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">HOME</a></li>
+                <li class="nav-item"><a href="#events" class="nav-link">EVENTS</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">ABOUT US</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title glitch" data-text="ECE TECH FEST">ECE TECH FEST</h1>
+            <p class="hero-subtitle">Department of Electronics and Communication Engineering</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="eventCount">0</span>
+                    <span class="stat-label">EVENTS</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">₹50K+</span>
+                    <span class="stat-label">PRIZES</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">PARTICIPANTS</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2 class="section-title">COMPETITIONS</h2>
+            <div class="events-grid" id="eventsGrid">
+                <!-- Events will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">ABOUT US</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Department of Electronics and Communication Engineering</h3>
+                    <p>
+                        The Department of Electronics and Communication Engineering is committed to excellence in education,
+                        research, and innovation. We strive to develop skilled professionals who can contribute to the
+                        advancement of technology and society.
+                    </p>
+                    <p>
+                        Our department organizes various technical events, workshops, and competitions throughout the year
+                        to enhance the practical knowledge and skills of our students. These events provide a platform for
+                        students to showcase their talents, learn new technologies, and network with industry professionals.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <h4>Innovation</h4>
+                            <p>Fostering creative thinking and technological innovation</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🏆</div>
+                            <h4>Excellence</h4>
+                            <p>Striving for excellence in all academic endeavors</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🤝</div>
+                            <h4>Collaboration</h4>
+                            <p>Building partnerships with industry and academia</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💡</div>
+                            <h4>Learning</h4>
+                            <p>Continuous learning and skill development</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <h4>Our Vision</h4>
+                        <p>To be a leading department in Electronics and Communication Engineering, recognized for innovation, research excellence, and producing industry-ready professionals.</p>
+                    </div>
+                    <div class="about-card">
+                        <h4>Our Mission</h4>
+                        <p>To provide quality education, foster research and innovation, and prepare students to meet the evolving challenges of the ECE industry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">CONTACT US</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Department Office</h4>
+                        <p>Electronics and Communication Engineering</p>
+                        <p>Building A, Third Floor</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>ece@college.edu</p>
+                        <p>events.ece@college.edu</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+91 XXXXX XXXXX</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Modal -->
+    <div id="registrationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="modal-title">EVENT REGISTRATION</h2>
+            <form id="registrationForm" class="registration-form">
+                <input type="hidden" id="eventId" name="eventId">
+                <input type="hidden" id="eventName" name="eventName">
+
+                <div class="form-group">
+                    <label for="studentName">Full Name *</label>
+                    <input type="text" id="studentName" name="studentName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="rollNumber">Roll Number *</label>
+                    <input type="text" id="rollNumber" name="rollNumber" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Year of Study *</label>
+                    <select id="year" name="year" required>
+                        <option value="">Select Year</option>
+                        <option value="1">1st Year</option>
+                        <option value="2">2nd Year</option>
+                        <option value="3">3rd Year</option>
+                        <option value="4">4th Year</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department *</label>
+                    <input type="text" id="department" name="department" value="ECE" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="teamSize">Team Size</label>
+                    <select id="teamSize" name="teamSize">
+                        <option value="1">Individual</option>
+                        <option value="2">2 Members</option>
+                        <option value="3">3 Members</option>
+                        <option value="4">4 Members</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="teamMembersGroup" style="display: none;">
+                    <label for="teamMembers">Team Members (comma-separated)</label>
+                    <textarea id="teamMembers" name="teamMembers" rows="3" placeholder="Enter team member names separated by commas"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">REGISTER NOW</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Event Details Modal -->
+    <div id="detailsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-details">&times;</span>
+            <div id="eventDetails"></div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        <div class="success-content">
+            <span class="success-icon">✓</span>
+            <p>Registration Successful!</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Department of Electronics and Communication Engineering. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
