@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "ALGORITHMIC TRADING",
+    "description": "Dive into the world of algorithmic trading and financial markets. Design trading strategies using technical analysis and machine learning algorithms.",
+    "category": "Competition",
+    "venue": "ECE Seminar Hall, Block A",
+    "date": "2025-11-20",
+    "time": "10:00 AM - 4:00 PM",
+    "prizePool": "₹15,000",
+    "image": "/images/algo-trading.jpg",
+    "registrationOpen": true
+  },
+  {
+    "id": "2",
+    "name": "BLINKATHON",
+    "description": "A 24-hour hardware hackathon focused on IoT and embedded systems. Build innovative solutions using microcontrollers and sensors.",
+    "category": "Hackathon",
+    "venue": "ECE Lab 3, Block B",
+    "date": "2025-11-22",
+    "time": "9:00 AM - 9:00 AM (Next Day)",
+    "prizePool": "₹25,000",
+    "image": "/images/blinkathon.jpg",
+    "registrationOpen": true
+  },
+  {
+    "id": "3",
+    "name": "LQ IDEATHON",
+    "description": "Present your innovative ideas to solve real-world problems in electronics and communication. Pitch your concepts to industry experts.",
+    "category": "Ideathon",
+    "venue": "ECE Auditorium, Main Block",
+    "date": "2025-11-25",
+    "time": "11:00 AM - 5:00 PM",
+    "prizePool": "₹20,000",
+    "image": "/images/ideathon.jpg",
+    "registrationOpen": true
+  },
+  {
+    "id": "4",
+    "name": "AI EDITION",
+    "description": "Explore the frontiers of artificial intelligence and machine learning. Compete in challenges involving computer vision, NLP, and deep learning.",
+    "category": "Competition",
+    "venue": "Computer Lab 2, Block C",
+    "date": "2025-11-27",
+    "time": "10:00 AM - 6:00 PM",
+    "prizePool": "₹30,000",
+    "image": "/images/ai-edition.jpg",
+    "registrationOpen": true
+  },
+  {
+    "id": "5",
+    "name": "AEROMODELLING",
+    "description": "Design, build, and fly your own RC aircraft. Showcase your aerodynamics knowledge and piloting skills in this exciting competition.",
+    "category": "Technical",
+    "venue": "College Ground",
+    "date": "2025-11-28",
+    "time": "8:00 AM - 2:00 PM",
+    "prizePool": "₹18,000",
+    "image": "/images/aeromodelling.jpg",
+    "registrationOpen": true
+  },
+  {
+    "id": "6",
+    "name": "NATIONAL INTEGRATION CHALLENGE",
+    "description": "A multidisciplinary challenge promoting innovation in communication technologies for national integration and development.",
+    "category": "Challenge",
+    "venue": "ECE Conference Hall",
+    "date": "2025-11-30",
+    "time": "9:00 AM - 5:00 PM",
+    "prizePool": "₹35,000",
+    "image": "/images/national-challenge.jpg",
+    "registrationOpen": true
+  }
+]
