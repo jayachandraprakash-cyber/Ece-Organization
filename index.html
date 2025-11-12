@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECE Department TechFest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="top-nav">
+      <div class="logo">ECE TECHFEST</div>
+      <button class="menu-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero-content" id="home">
+      <h1>ECE Department TechFest 2025</h1>
+      <p>Experience the fusion of innovation, creativity, and technology.</p>
+      <a href="#events" class="btn btn-primary">Explore Events</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="events" id="events">
+      <h2>Featured Events</h2>
+      <div class="events-grid" id="eventsGrid">
+        <!-- Event cards loaded from JSON -->
+      </div>
+    </section>
+
+    <section class="register" id="register">
+      <h2>Register for Events</h2>
+      <form id="registrationForm">
+        <div class="form-grid">
+          <label>
+            Name
+            <input type="text" name="name" required placeholder="Your full name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" required placeholder="10-digit number" pattern="[0-9]{10}" />
+          </label>
+          <label>
+            College ID
+            <input type="text" name="collegeId" required placeholder="College ID" />
+          </label>
+          <label>
+            Department
+            <select name="department" required>
+              <option value="">Select department</option>
+              <option value="ECE" selected>ECE</option>
+              <option value="CSE">CSE</option>
+              <option value="EEE">EEE</option>
+              <option value="MECH">MECH</option>
+              <option value="CIVIL">CIVIL</option>
+            </select>
+          </label>
+          <label>
+            Event
+            <select name="event" id="eventSelect" required>
+              <option value="">Select an event</option>
+            </select>
+          </label>
+        </div>
+        <label class="full-width">
+          Message / Team Details
+          <textarea name="message" rows="4" placeholder="Additional info or team members"></textarea>
+        </label>
+        <button type="submit" class="btn btn-secondary">Submit Registration</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-content">
+        <h2>About Us</h2>
+        <p>
+          The Department of Electronics and Communication Engineering (ECE) is committed to nurturing
+          innovators who design futuristic solutions for real-world challenges. Our annual TechFest
+          showcases cutting-edge projects, workshops, and competitions that ignite curiosity and inspire collaboration.
+        </p>
+        <p>
+          From AI-driven robotics to embedded systems, we empower students with hands-on experiences,
+          mentorship from industry experts, and a platform to launch bold ideas. Join us to explore the
+          next frontier of technology.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Event Coordinators</h3>
+          <ul>
+            <li>Ananya Rao – +91 98765 43210</li>
+            <li>Rohit Menon – +91 87654 32109</li>
+            <li>Priya Sharma – ece.techfest@college.edu</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Venue</h3>
+          <p>ECE Block, Aurora Institute of Technology</p>
+          <p>123 Innovation Drive, Chennai, Tamil Nadu</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 ECE TechFest. All rights reserved.</p>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

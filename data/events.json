@@ -1,0 +1,37 @@
+{
+  "events": [
+    {
+      "id": "algorithms-arena",
+      "title": "Algorithmic Showdown",
+      "type": "Competition",
+      "description": "Benchmark your coding prowess in a high-pressure algorithm design challenge.",
+      "date": "2025-02-12",
+      "time": "10:00 AM",
+      "venue": "Innovation Lab 301",
+      "registrationLink": "https://example.com/register/algorithms",
+      "detailsLink": "https://example.com/events/algorithms"
+    },
+    {
+      "id": "ai-evolution",
+      "title": "AI Evolution",
+      "type": "Workshop",
+      "description": "Dive into applied machine learning with hands-on model deployment sessions.",
+      "date": "2025-02-13",
+      "time": "2:00 PM",
+      "venue": "ECE Auditorium",
+      "registrationLink": "https://example.com/register/ai",
+      "detailsLink": "https://example.com/events/ai"
+    },
+    {
+      "id": "hack-horizon",
+      "title": "Hack Horizon 24H",
+      "type": "Hackathon",
+      "description": "Collaborate overnight to build transformative solutions across IoT and embedded systems.",
+      "date": "2025-02-14",
+      "time": "6:00 PM",
+      "venue": "Makerspace Zone",
+      "registrationLink": "https://example.com/register/hackathon",
+      "detailsLink": "https://example.com/events/hackathon"
+    }
+  ]
+}
